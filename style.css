@@ -1,0 +1,819 @@
+
+/* =====================================
+   WEBSITE RESMI SDIT AN-NAWA SAMARINDA
+   Desain: Royal Blue, Gold & White
+===================================== */
+
+/* 1. PENGATURAN DASAR */
+:root {
+    --primary: #123b72;
+    --primary-dark: #0b2850;
+    --primary-light: #eaf1fa;
+    --gold: #d9ad52;
+    --gold-light: #f4e4bd;
+    --white: #ffffff;
+    --text: #26364b;
+    --muted: #718096;
+    --background: #f7f9fc;
+    --border: #e5eaf1;
+    --shadow: 0 8px 28px rgba(18, 59, 114, 0.09);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 85px;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: var(--text);
+    line-height: 1.7;
+    background: var(--white);
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.container {
+    width: min(1120px, 90%);
+    margin: auto;
+}
+
+.section-padding {
+    padding: 85px 0;
+}
+
+/* 2. HEADER DAN NAVIGASI */
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: var(--white);
+    box-shadow: 0 2px 15px rgba(0, 0, 0, 0.06);
+}
+
+.navbar {
+    min-height: 82px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo-placeholder {
+    width: 53px;
+    height: 53px;
+    border: 2px solid var(--gold);
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    background: var(--primary);
+    color: var(--white);
+    font-size: 20px;
+    font-weight: bold;
+}
+.logo-placeholder img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+    background: #ffffff;
+    padding: 3px;
+    box-sizing: border-box;
+}
+.brand-text {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.3;
+}
+
+.brand-text strong {
+    color: var(--primary);
+    font-size: 17px;
+    letter-spacing: 0.5px;
+}
+
+.brand-text span {
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: var(--gold);
+    font-weight: bold;
+}
+
+.nav-menu {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.nav-menu a {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--text);
+    transition: 0.3s;
+}
+
+.nav-menu a:hover {
+    color: var(--gold);
+}
+
+.nav-menu .nav-button {
+    padding: 10px 20px;
+    border-radius: 6px;
+    color: var(--white);
+    background: var(--primary);
+}
+
+.nav-menu .nav-button:hover {
+    background: var(--gold);
+    color: var(--primary-dark);
+}
+
+.menu-toggle {
+    display: none;
+    border: none;
+    background: none;
+    font-size: 27px;
+    color: var(--primary);
+    cursor: pointer;
+}
+
+/* 3. HERO / BERANDA */
+.hero {
+    min-height: 590px;
+    display: flex;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+    background:
+linear-gradient(
+    rgba(0, 24, 100, 0.8),
+    rgba(0, 24, 100, 0.8)
+),
+url("./assets/images/foto%20gedung%20sekolah.jpg") center center / cover no-repeat;
+}
+
+.hero::after {
+    content: "";
+    position: absolute;
+    width: 360px;
+    height: 360px;
+    border: 1px solid rgba(217, 173, 82, 0.25);
+    border-radius: 50%;
+    right: -100px;
+    top: 100px;
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(
+        circle at 80% 50%,
+        transparent,
+        rgba(8, 34, 69, 0.25)
+    );
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    padding-top: 75px;
+    padding-bottom: 75px;
+    color: var(--white);
+}
+
+.eyebrow,
+.section-label {
+    color: var(--gold);
+    font-size: 12px;
+    letter-spacing: 2px;
+    font-weight: bold;
+}
+
+.hero h1 {
+    max-width: 720px;
+    font-size: clamp(34px, 5vw, 57px);
+    line-height: 1.2;
+    margin: 22px 0;
+}
+
+.hero h1 span {
+    color: var(--gold);
+}
+
+.hero-content > p {
+    max-width: 620px;
+    font-size: 16px;
+    color: #e1e9f5;
+    margin-bottom: 30px;
+}
+
+.hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 13px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 13px 24px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-gold {
+    background: var(--gold);
+    color: var(--primary-dark);
+}
+
+.btn-gold:hover {
+    background: var(--white);
+    transform: translateY(-3px);
+}
+
+.btn-outline {
+    border: 1px solid rgba(255, 255, 255, 0.7);
+    color: var(--white);
+}
+
+.btn-outline:hover {
+    background: var(--white);
+    color: var(--primary);
+}
+
+.hero-motto {
+    margin-top: 55px;
+    font-size: 12px;
+    letter-spacing: 3px;
+    font-weight: bold;
+}
+
+.hero-motto span {
+    color: var(--gold);
+    padding: 0 7px;
+}
+
+/* 4. SAMBUTAN DAN PROFIL */
+.welcome-grid {
+    display: grid;
+    grid-template-columns: 0.85fr 1.15fr;
+    gap: 65px;
+    align-items: center;
+}
+
+.welcome-decoration {
+    min-height: 320px;
+    border-radius: 14px;
+    background: linear-gradient(
+        140deg,
+        var(--primary),
+        var(--primary-dark)
+    );
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: var(--white);
+    position: relative;
+    overflow: hidden;
+}
+
+.welcome-decoration::before,
+.welcome-decoration::after {
+    content: "";
+    position: absolute;
+    border: 1px solid rgba(217, 173, 82, 0.35);
+    border-radius: 50%;
+    width: 250px;
+    height: 250px;
+}
+
+.welcome-decoration::after {
+    width: 310px;
+    height: 310px;
+}
+
+.welcome-symbol {
+    color: var(--gold);
+    font-size: 55px;
+    font-weight: bold;
+    position: relative;
+    z-index: 1;
+}
+
+.welcome-decoration span {
+    position: relative;
+    z-index: 1;
+    font-size: 11px;
+    letter-spacing: 3px;
+    margin-top: 10px;
+}
+
+.welcome-text h2 {
+    font-size: 28px;
+    color: var(--primary);
+    line-height: 1.35;
+    margin: 15px 0;
+}
+
+.welcome-text p {
+    font-size: 14px;
+    color: var(--muted);
+    margin-bottom: 15px;
+    text-align: justify;
+}
+
+.text-link {
+    display: inline-block;
+    margin-top: 10px;
+    color: var(--primary);
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* 5. VISI DAN MISI */
+.vision {
+    background: var(--background);
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-heading h2 {
+    font-size: 34px;
+    color: var(--primary);
+    margin: 10px 0;
+}
+
+.section-heading p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.vision-card {
+    max-width: 800px;
+    margin: auto;
+    padding: 35px;
+    background: var(--primary);
+    color: var(--white);
+    text-align: center;
+    border-radius: 12px;
+    position: relative;
+    overflow: hidden;
+}
+
+.card-number {
+    color: var(--gold);
+    font-size: 13px;
+    letter-spacing: 3px;
+}
+
+.vision-card h3 {
+    color: var(--gold);
+    font-size: 25px;
+    margin: 8px 0;
+}
+
+.vision-card p {
+    font-size: 17px;
+}
+
+.mission-title {
+    text-align: center;
+    color: var(--primary);
+    font-size: 23px;
+    margin: 50px 0 25px;
+}
+
+.mission-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+.mission-card {
+    padding: 25px 20px;
+    border-radius: 10px;
+    background: var(--white);
+    border: 1px solid var(--border);
+    transition: 0.3s;
+}
+
+.mission-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow);
+}
+
+.mission-card span {
+    color: var(--gold);
+    font-weight: bold;
+    font-size: 13px;
+}
+
+.mission-card h4 {
+    color: var(--primary);
+    margin: 10px 0;
+    font-size: 16px;
+}
+
+.mission-card p {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+/* 6. PROGRAM PENDIDIKAN */
+.program-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.program-card {
+    padding: 30px 22px;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.program-card:hover {
+    border-color: var(--gold);
+    box-shadow: var(--shadow);
+    transform: translateY(-5px);
+}
+
+.program-icon {
+    width: 55px;
+    height: 55px;
+    display: grid;
+    place-items: center;
+    background: var(--primary-light);
+    border-radius: 10px;
+    font-size: 26px;
+}
+
+.program-card h3 {
+    color: var(--primary);
+    font-size: 17px;
+    margin: 18px 0 10px;
+}
+
+.program-card p {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+/* 7. BERITA */
+.news {
+    background: var(--background);
+}
+
+.empty-content {
+    max-width: 650px;
+    margin: auto;
+    padding: 55px 25px;
+    background: var(--white);
+    text-align: center;
+    border-radius: 12px;
+    border: 1px dashed var(--border);
+}
+
+.empty-icon {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.empty-content h3 {
+    color: var(--primary);
+    margin-bottom: 8px;
+}
+
+.empty-content p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+
+/* 8. GALERI */
+.gallery {
+    background: var(--white);
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.gallery-item {
+    height: 230px;
+    border-radius: 12px;
+    overflow: hidden;
+    background: var(--primary-light);
+    box-shadow: var(--shadow);
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.4s ease;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.06);
+}
+
+/* 9. SPMB */
+.admission {
+    background: linear-gradient(
+        120deg,
+        var(--primary-dark),
+        var(--primary)
+    );
+    text-align: center;
+    color: var(--white);
+}
+
+.admission h2 {
+    font-size: 34px;
+    margin: 15px 0;
+}
+
+.admission p {
+    max-width: 650px;
+    margin: 0 auto 25px;
+    color: #e1e9f5;
+    font-size: 15px;
+}
+
+.admission small {
+    display: block;
+    margin-top: 18px;
+    color: #c7d5e8;
+    font-size: 11px;
+}
+
+/* 10. KONTAK */
+.contact-card {
+    max-width: 700px;
+    margin: auto;
+    padding: 35px;
+    background: var(--background);
+    border-radius: 12px;
+    border-left: 4px solid var(--gold);
+}
+
+.contact-card h3 {
+    color: var(--primary);
+    margin-bottom: 15px;
+}
+
+.contact-card p {
+    font-size: 14px;
+    color: var(--muted);
+    margin: 8px 0;
+}
+
+/* 11. FOOTER */
+.footer {
+    background: var(--primary-dark);
+    padding: 40px 0;
+    text-align: center;
+    color: var(--white);
+}
+
+.footer h3 {
+    color: var(--gold);
+    font-size: 20px;
+    letter-spacing: 1px;
+}
+.footer-motto {
+    color: var(--gold);
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-top: 10px;
+}
+
+.footer-description {
+    max-width: 500px;
+    margin: 12px auto 0;
+    color: #d5dfed;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.footer p {
+    font-size: 13px;
+    margin-top: 7px;
+}
+
+.copyright {
+    margin-top: 25px !important;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255,255,255,0.15);
+    color: #b8c8dc;
+    font-size: 11px !important;
+}
+
+/* 12. TAMPILAN TABLET */
+@media (max-width: 900px) {
+    .nav-menu {
+        gap: 13px;
+    }
+
+    .nav-menu a {
+        font-size: 12px;
+    }
+
+    .mission-grid,
+    .program-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .welcome-grid {
+        gap: 35px;
+    }
+}
+
+/* 13. TAMPILAN HP */
+@media (max-width: 650px) {
+    .section-padding {
+        padding: 60px 0;
+    }
+
+    .navbar {
+        min-height: 70px;
+    }
+
+    .logo-placeholder {
+        width: 45px;
+        height: 45px;
+    }
+
+    .brand-text strong {
+        font-size: 14px;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-menu {
+        display: none;
+        position: absolute;
+        top: 70px;
+        left: 0;
+        width: 100%;
+        padding: 20px 5%;
+        background: var(--white);
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        box-shadow: 0 8px 15px rgba(0,0,0,0.08);
+    }
+
+    .nav-menu.active {
+        display: flex;
+    }
+
+    .nav-menu a {
+        padding: 12px 8px;
+        border-bottom: 1px solid var(--border);
+        font-size: 14px;
+    }
+
+    .nav-menu .nav-button {
+        text-align: center;
+        margin-top: 12px;
+    }
+
+    .hero {
+        min-height: 530px;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .hero-content > p {
+        font-size: 14px;
+    }
+
+    .hero-motto {
+        font-size: 10px;
+        letter-spacing: 1.5px;
+    }
+
+   .welcome-grid {
+    grid-template-columns: 1fr;
+    gap: 25px;
+}
+
+.welcome-decoration {
+    min-height: 180px;
+}
+
+.welcome-text {
+    margin-top: 0;
+}
+
+.welcome-text h2 {
+    font-size: 23px;
+    line-height: 1.4;
+    margin: 10px 0 15px;
+}
+
+.welcome-text p {
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 12px;
+    text-align: left;
+}
+
+.welcome-text .text-link {
+    margin-top: 5px;
+}
+    .section-heading h2 {
+        font-size: 27px;
+    }
+
+    .mission-grid,
+    .program-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .mission-card,
+    .program-card {
+        padding: 23px;
+    }
+
+    .vision-card {
+        padding: 28px 20px;
+    }
+
+    .vision-card p {
+        font-size: 14px;
+    }
+
+    .admission h2 {
+        font-size: 27px;
+    }
+
+    .contact-card {
+        padding: 25px;
+    }
+
+    /* Galeri pada tampilan HP */
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .gallery-item {
+        height: 145px;
+    }
+}
+
+
+/* Logo resmi SDIT An-Nawa */
+.logo-placeholder {
+    width: 60px;
+    height: 60px;
+    border: 2px solid var(--gold);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #ffffff;
+    overflow: hidden;
+    flex-shrink: 0;
+    box-sizing: border-box;
+}
+
+.logo-placeholder img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+    padding: 3px;
+    box-sizing: border-box;
+}
