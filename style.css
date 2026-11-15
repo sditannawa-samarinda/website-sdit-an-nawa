@@ -817,3 +817,591 @@ url("./assets/images/foto%20gedung%20sekolah.jpg") center center / cover no-repe
     padding: 3px;
     box-sizing: border-box;
 }
+
+
+/* =====================================
+   HALAMAN SPMB SDIT AN-NAWA
+===================================== */
+
+/* Bagian pembuka */
+
+.spmb-hero {
+    background:
+        linear-gradient(
+            rgba(11, 40, 80, 0.48),
+            rgba(11, 40, 80, 0.38)
+        ),
+        url("assets/images/background-spmb.png");
+
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+
+    color: var(--white);
+    padding: 90px 0;
+    text-align: center;
+}
+
+
+.spmb-label {
+    display: inline-block;
+    padding: 8px 20px;
+    border: 1px solid var(--gold);
+    border-radius: 30px;
+    color: var(--gold-light);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 20px;
+}
+
+.spmb-hero h1 {
+    font-size: clamp(30px, 5vw, 48px);
+    margin-bottom: 12px;
+    color: var(--white);
+}
+
+.spmb-hero h2 {
+    color: var(--gold-light);
+    font-size: 23px;
+    margin-bottom: 18px;
+}
+
+.spmb-hero p {
+    max-width: 650px;
+    margin: 0 auto 30px;
+    line-height: 1.8;
+    font-size: 17px;
+}
+
+.spmb-btn {
+    display: inline-block;
+    padding: 14px 28px;
+    background: var(--gold);
+    color: var(--primary-dark);
+    text-decoration: none;
+    font-weight: 700;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.spmb-btn:hover {
+    background: var(--gold-light);
+    transform: translateY(-3px);
+}
+
+/* Bagian informasi */
+.spmb-section {
+    padding: 70px 0;
+    background: var(--white);
+}
+
+.spmb-light {
+    background: var(--background);
+}
+
+.spmb-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.spmb-heading span {
+    color: var(--gold);
+    font-weight: 700;
+    font-size: 13px;
+    letter-spacing: 1px;
+}
+
+.spmb-heading h2 {
+    color: var(--primary);
+    font-size: 30px;
+    margin-top: 10px;
+}
+
+.spmb-intro {
+    max-width: 850px;
+    margin: 0 auto 18px;
+    color: var(--text);
+    line-height: 1.9;
+    text-align: justify;
+}
+
+/* Kartu informasi dan program */
+.spmb-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.spmb-card {
+    background: var(--white);
+    padding: 28px 24px;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+    transition: 0.3s;
+}
+
+.spmb-card:hover {
+    transform: translateY(-5px);
+}
+
+.spmb-card h3 {
+    color: var(--primary);
+    margin-bottom: 12px;
+    font-size: 18px;
+}
+
+.spmb-card p {
+    color: var(--muted);
+    line-height: 1.8;
+    font-size: 14px;
+}
+
+/* Persyaratan dan informasi */
+.spmb-info-card {
+    max-width: 850px;
+    margin: auto;
+    padding: 30px;
+    background: var(--white);
+    border-left: 5px solid var(--gold);
+    border-radius: 10px;
+    box-shadow: var(--shadow);
+}
+
+.spmb-info-card p {
+    color: var(--text);
+    line-height: 1.9;
+    margin-bottom: 12px;
+}
+
+.spmb-info-card p:last-child {
+    margin-bottom: 0;
+}
+
+/* Tahapan pendaftaran */
+.spmb-steps {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.spmb-step {
+    padding: 25px 20px;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    background: var(--white);
+    text-align: center;
+}
+
+.spmb-step span {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background: var(--primary-light);
+    color: var(--primary);
+    font-weight: 700;
+    font-size: 18px;
+    margin-bottom: 18px;
+}
+
+.spmb-step h3 {
+    color: var(--primary);
+    font-size: 17px;
+    margin-bottom: 10px;
+}
+
+.spmb-step p {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* Bagian ajakan mendaftar */
+.spmb-cta {
+    padding: 70px 0;
+    background: var(--primary);
+    color: var(--white);
+    text-align: center;
+}
+
+.spmb-cta h2 {
+    color: var(--white);
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.spmb-cta p {
+    line-height: 1.8;
+    margin-bottom: 12px;
+}
+
+.spmb-contact-note {
+    color: var(--gold-light);
+    font-weight: 600;
+}
+
+/* Tampilan tablet */
+@media (max-width: 900px) {
+    .spmb-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .spmb-steps {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Tampilan HP */
+@media (max-width: 600px) {
+    .spmb-hero {
+        padding: 65px 0;
+    }
+
+    .spmb-hero h2 {
+        font-size: 20px;
+    }
+
+    .spmb-hero p {
+        font-size: 15px;
+    }
+
+    .spmb-section {
+        padding: 50px 0;
+    }
+
+    .spmb-heading h2 {
+        font-size: 24px;
+    }
+
+    .spmb-grid,
+    .spmb-steps {
+        grid-template-columns: 1fr;
+    }
+
+    .spmb-card,
+    .spmb-step {
+        padding: 22px;
+    }
+
+    .spmb-info-card {
+        padding: 22px;
+    }
+
+    .spmb-cta {
+        padding: 55px 0;
+    }
+
+    .spmb-cta h2 {
+        font-size: 24px;
+    }
+}
+
+/* TAMPILAN TABEL PEMBIAYAAN SPMB */
+.spmb-cost-table {
+    width: 100%;
+    overflow-x: auto;
+    margin: 20px 0;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+    background: var(--white);
+}
+
+.spmb-cost-table table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+    font-size: 14px;
+}
+
+.spmb-cost-table th {
+    background: var(--primary);
+    color: var(--white);
+    padding: 15px 12px;
+    font-weight: 600;
+}
+
+.spmb-cost-table td {
+    padding: 13px 12px;
+    border-bottom: 1px solid var(--border);
+    color: var(--text);
+}
+
+.spmb-cost-table th:first-child,
+.spmb-cost-table td:first-child {
+    text-align: left;
+    width: 46%;
+}
+
+.spmb-cost-table th:not(:first-child),
+.spmb-cost-table td:not(:first-child) {
+    width: 27%;
+    white-space: nowrap;
+}
+
+.spmb-cost-table tbody tr:nth-child(even) {
+    background: var(--background);
+}
+
+.spmb-cost-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.spmb-cost-table .spmb-cost-total {
+    background: var(--primary-light);
+}
+
+.spmb-cost-table .spmb-cost-total td {
+    color: var(--primary);
+    font-weight: 700;
+    padding-top: 16px;
+    padding-bottom: 16px;
+    border-top: 2px solid var(--primary);
+}
+
+.spmb-cost-note {
+    background: var(--primary-light);
+    border-left: 4px solid var(--gold);
+    padding: 15px 18px;
+    border-radius: 8px;
+    line-height: 1.7;
+    font-size: 14px;
+    margin-top: 18px;
+}
+
+/* PENYESUAIAN TAMPILAN HP */
+@media (max-width: 600px) {
+    .spmb-cost-table table {
+        min-width: 500px;
+        font-size: 13px;
+    }
+
+    .spmb-cost-table th,
+    .spmb-cost-table td {
+        padding: 12px 10px;
+    }
+
+    .spmb-cost-note {
+        font-size: 13px;
+        padding: 13px 15px;
+    }
+}
+
+/* PERSYARATAN CALON MURID SPMB */
+.spmb-requirements {
+    padding-left: 24px;
+    margin: 18px 0 22px;
+    line-height: 1.8;
+    color: var(--text);
+}
+
+.spmb-requirements li {
+    padding-left: 8px;
+    margin-bottom: 10px;
+}
+
+.spmb-document-box {
+    background: var(--background);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 20px 24px;
+    margin-top: 22px;
+}
+
+.spmb-document-box h3 {
+    color: var(--primary);
+    margin-bottom: 14px;
+}
+
+.spmb-document-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.spmb-document-list li {
+    position: relative;
+    padding: 9px 0 9px 30px;
+    border-bottom: 1px solid var(--border);
+    color: var(--text);
+    line-height: 1.6;
+}
+
+.spmb-document-list li:last-child {
+    border-bottom: none;
+}
+
+.spmb-document-list li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    color: var(--primary);
+    font-weight: bold;
+}
+
+.spmb-requirement-note {
+    background: var(--primary-light);
+    border-left: 4px solid var(--gold);
+    border-radius: 8px;
+    padding: 14px 18px;
+    margin-top: 20px;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+@media (max-width: 600px) {
+    .spmb-document-box {
+        padding: 16px;
+    }
+
+    .spmb-requirements {
+        padding-left: 22px;
+    }
+
+    .spmb-requirement-note {
+        font-size: 13px;
+    }
+}
+
+/* IKON DAN TAMPILAN ALUR PENDAFTARAN */
+.spmb-step {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 24px 20px;
+    box-shadow: var(--shadow);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.spmb-step:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(18, 59, 114, 0.13);
+}
+
+.spmb-step-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.spmb-step-number {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    background: var(--primary);
+    color: var(--white);
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.spmb-step-icon {
+    width: 62px;
+    height: 62px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 16px;
+    background: var(--primary-light);
+    color: var(--primary);
+}
+
+.spmb-step-icon svg {
+    width: 34px;
+    height: 34px;
+}
+
+.spmb-step h3 {
+    color: var(--primary);
+    margin-bottom: 10px;
+    font-size: 17px;
+}
+
+.spmb-step p {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* PENYESUAIAN ALUR DI HP */
+@media (max-width: 600px) {
+    .spmb-step {
+        padding: 20px;
+    }
+
+    .spmb-step-icon {
+        width: 54px;
+        height: 54px;
+    }
+
+    .spmb-step-icon svg {
+        width: 30px;
+        height: 30px;
+    }
+}
+
+/* TANGGAL PADA ALUR PENDAFTARAN */
+.spmb-step-date {
+    display: inline-block;
+    color: var(--primary);
+    background: var(--gold-light);
+    padding: 6px 10px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 700;
+    margin-bottom: 12px;
+    line-height: 1.5;
+}
+
+.spmb-step h3 {
+    margin-bottom: 10px;
+}
+
+/* PERBAIKAN TAMPILAN ALUR DAN TANGGAL SPMB */
+.spmb-steps {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+    align-items: stretch;
+}
+
+.spmb-step {
+    min-width: 0;
+}
+
+.spmb-step-date {
+    display: inline-block;
+    white-space: nowrap;
+    max-width: 100%;
+    font-size: clamp(9px, 1.2vw, 12px);
+    padding: 6px 8px;
+    margin-bottom: 14px;
+}
+
+.spmb-step h3 {
+    line-height: 1.4;
+    overflow-wrap: break-word;
+    margin-bottom: 10px;
+}
+
+.spmb-step p {
+    line-height: 1.7;
+}
+
+/* TAMPILAN PONSEL */
+@media (max-width: 600px) {
+    .spmb-steps {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .spmb-step-date {
+        font-size: 10px;
+        padding: 6px 8px;
+    }
+}
